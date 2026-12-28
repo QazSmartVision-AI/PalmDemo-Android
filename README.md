@@ -48,7 +48,7 @@ the center of the frame and rejects cut-off or blurred scans.
 - Android Studio with JDK 17
 - A device with Android 7.0 (API 24) or later
 
-The SDK's x86 and x86_64 libraries are included for emulators, but have not been tested yet.
+The SDK's x86 and x86_64 libraries are included for emulators.
 
 ## Build and run
 
